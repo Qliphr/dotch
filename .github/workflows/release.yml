@@ -15,7 +15,7 @@ jobs:
     env:
       HAS_CERT: ${{ secrets.DEVELOPER_ID_P12 != '' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Version from tag
         run: |
