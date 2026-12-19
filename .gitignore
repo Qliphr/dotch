@@ -1,0 +1,13 @@
+# Build
+.build/
+build/
+.swiftpm/
+*.dmg
+*.zip
+dist/
+
+# Icône générée par build.sh
+Resources/AppIcon.icns
+
+# macOS
+.DS_Store
