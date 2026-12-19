@@ -24,6 +24,9 @@ APP=build/Dotch.app
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp .build/release/Dotch "$APP/Contents/MacOS/Dotch"
+# Retire les symboles de débogage : ils contiennent les chemins complets de la machine
+# qui compile (ex. /Users/<nom>/...). Rien de personnel ne doit partir dans l'app.
+strip -S -x "$APP/Contents/MacOS/Dotch"
 cp Resources/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
 
 cat > "$APP/Contents/Info.plist" <<PLIST
