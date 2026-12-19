@@ -16,6 +16,14 @@
   <a href="README.fr.md">Français</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Qliphr/dotch/releases/latest"><img src="https://img.shields.io/github/v/release/Qliphr/dotch?label=release&color=2e5a5e" alt="Latest release"></a>
+  <a href="https://github.com/Qliphr/dotch/actions/workflows/ci.yml"><img src="https://github.com/Qliphr/dotch/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-black?logo=apple" alt="macOS 14+">
+  <img src="https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white" alt="Swift 6">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Qliphr/dotch?color=blue" alt="MIT license"></a>
+</p>
+
 <!-- TODO: add a demo GIF here (the dot morphing into the panel) -->
 <!-- <p align="center"><img src="docs/demo.gif" width="720" alt="Dotch demo"></p> -->
 
@@ -108,7 +116,9 @@ Dotch is fully local. Your tasks are files on your disk; nothing is sent anywher
 
 ## Contributing
 
-Issues and pull requests are welcome. The app builds with `./build.sh` (Swift Package Manager, no Xcode project needed).
+Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). The app builds with `./build.sh` (Swift Package Manager, no Xcode project needed). Changes are listed in the [CHANGELOG](CHANGELOG.md); security issues go through [SECURITY.md](SECURITY.md).
+
+> **Heads-up:** releases are not notarized yet. The first time you open Dotch, macOS may say it's from an unidentified developer: right-click **Dotch.app** → **Open** → **Open**.
 
 ## Credits
 
